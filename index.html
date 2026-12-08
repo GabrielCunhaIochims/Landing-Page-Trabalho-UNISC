@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="UmaLojaVirtual - Sua loja online de tecnologia e eletrônicos com preços competitivos e frete grátis.">
+    <title>UmaLojaVirtual</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <h1 class="logo">UmaLojaVirtual</h1>
+
+            <!-- Menu hamburger (mobile) -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle" hidden>
+            <label for="menu-toggle" class="menu-icon" aria-label="Abrir menu">
+                <img src="assets/icons/Hamburger.png" alt="Menu">
+            </label>
+
+            <nav class="nav" id="main-nav">
+                <a href="#home">Home</a>
+                <a href="#produtos">Produtos</a>
+                <a href="#sobre">Sobre Nós</a>
+                <a href="#contato">Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Botão voltar ao topo -->
+    <a href="#home" class="back-to-top" aria-label="Voltar ao topo">↑</a>
+
+    <main>
+        <!-- Seção Home / Banner -->
+        <section id="home" class="section-home">
+            <div class="banner banner-desktop">
+                <img src="assets/banner/Banner.png" alt="Banner principal - UmaLojaVirtual">
+            </div>
+            <div class="banner banner-mobile">
+                <img src="assets/banner/BannerMobile.png" alt="Banner mobile - UmaLojaVirtual">
+            </div>
+
+            <div class="info-card">
+                <p>
+                    <strong>Bem-vindo à UmaLojaVirtual</strong>, o seu destino online para tecnologia de confiança!
+                    Aqui você encontra uma seleção completa de produtos eletrônicos de alta qualidade, pensada para
+                    atender às suas necessidades com praticidade e segurança. Nossa missão é proporcionar uma
+                    experiência de compra única, com preços competitivos, promoções exclusivas e um atendimento
+                    dedicado que coloca você em primeiro lugar.
+                </p>
+                <p>
+                    Explore nosso catálogo e descubra novidades e ofertas imperdíveis todos os dias.
+                    Obrigado por escolher a UmaLojaVirtual — onde inovação e confiança se encontram!
+                </p>
+            </div>
+        </section>
+
+        <!-- Seção Produtos -->
+        <section id="produtos" class="section-produtos">
+            <div class="section-header">
+                <h2>Nossos Produtos em destaque</h2>
+                <p class="promo">Compre agora e leve <strong>frete grátis</strong> em compras acima de R$ 30!</p>
+            </div>
+
+            <!-- Carrossel de produtos -->
+            <div class="carousel-wrapper">
+                <div class="carousel">
+                    <div class="carousel-track">
+                        <!-- Grupo 1 -->
+                        <div class="product-card">
+                            <a href="#popup1">
+                                <img src="assets/produtos/Produto1.jpeg" alt="Cafeteira">
+                                <h3>Cafeteira</h3>
+                                <p class="price">R$ 145,90</p>
+                            </a>
+                        </div>
+                        <div class="product-card">
+                            <a href="#popup2">
+                                <img src="assets/produtos/Produto2.jpeg" alt="Monitor">
+                                <h3>Monitor</h3>
+                                <p class="price">R$ 1.264,17</p>
+                            </a>
+                        </div>
+                        <div class="product-card">
+                            <a href="#popup3">
+                                <img src="assets/produtos/Produto3.jpeg" alt="Monitor Portátil">
+                                <h3>Monitor Portátil</h3>
+                                <p class="price">R$ 834,05</p>
+                            </a>
+                        </div>
+                        <div class="product-card">
+                            <a href="#popup4">
+                                <img src="assets/produtos/Produto4.jpeg" alt="Mini Projetor">
+                                <h3>Mini Projetor</h3>
+                                <p class="price">R$ 577,97</p>
+                            </a>
+                        </div>
+                        <div class="product-card">
+                            <a href="#popup5">
+                                <img src="assets/produtos/Produto5.jpeg" alt="Fone Bluetooth">
+                                <h3>Fone Bluetooth</h3>
+                                <p class="price">R$ 588,69</p>
+                            </a>
+                        </div>
+                        <div class="product-card">
+                            <a href="#popup6">
+                                <img src="assets/produtos/Produto6.jpeg" alt="Monitor Led">
+                                <h3>Desktop + Monitor</h3>
+                                <p class="price">R$ 839,90</p>
+                            </a>
+                        </div>
+
+                        <!-- Grupo 2 (duplicado para efeito infinito) -->
+                        <div class="product-card" aria-hidden="true">
+                            <a href="#popup1">
+                                <img src="assets/produtos/Produto1.jpeg" alt="">
+                                <h3>Cafeteira</h3>
+                                <p class="price">R$ 145,90</p>
+                            </a>
+                        </div>
+                        <div class="product-card" aria-hidden="true">
+                            <a href="#popup2">
+                                <img src="assets/produtos/Produto2.jpeg" alt="">
+                                <h3>Monitor</h3>
+                                <p class="price">R$ 1.264,17</p>
+                            </a>
+                        </div>
+                        <div class="product-card" aria-hidden="true">
+                            <a href="#popup3">
+                                <img src="assets/produtos/Produto3.jpeg" alt="">
+                                <h3>Monitor Portátil</h3>
+                                <p class="price">R$ 834,05</p>
+                            </a>
+                        </div>
+                        <div class="product-card" aria-hidden="true">
+                            <a href="#popup4">
+                                <img src="assets/produtos/Produto4.jpeg" alt="">
+                                <h3>Mini Projetor</h3>
+                                <p class="price">R$ 577,97</p>
+                            </a>
+                        </div>
+                        <div class="product-card" aria-hidden="true">
+                            <a href="#popup5">
+                                <img src="assets/produtos/Produto5.jpeg" alt="">
+                                <h3>Fone Bluetooth</h3>
+                                <p class="price">R$ 588,69</p>
+                            </a>
+                        </div>
+                        <div class="product-card" aria-hidden="true">
+                            <a href="#popup6">
+                                <img src="assets/produtos/Produto6.jpeg" alt="">
+                                <h3>Desktop + Monitor</h3>
+                                <p class="price">R$ 839,90</p>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Popups de produtos -->
+        <div id="popup1" class="popup">
+            <div class="popup-content">
+                <a href="#produtos" class="close" aria-label="Fechar">&times;</a>
+                <img src="assets/produtos/Produto1.jpeg" alt="Cafeteira Elétrica Electrolux">
+                <h2>Cafeteira Elétrica Electrolux</h2>
+                <p class="description">
+                    A cafeteira elétrica da Electrolux combina elegância e funcionalidade para transformar sua rotina de café.
+                    Com design moderno em preto e inox, ela conta com jarra de vidro resistente posicionada sobre uma base aquecida,
+                    mantendo o café na temperatura ideal. O reservatório de água com indicador de nível facilita o preparo,
+                    enquanto o sistema de filtragem garante sabor puro e aroma intenso.
+                </p>
+                <div class="price-box">
+                    <span class="current-price">R$ 145,90</span>
+                    <span class="old-price">R$ 199,90</span>
+                </div>
+                <button type="button" class="btn-buy">Comprar</button>
+            </div>
+        </div>
+
+        <div id="popup2" class="popup">
+            <div class="popup-content">
+                <a href="#produtos" class="close" aria-label="Fechar">&times;</a>
+                <img src="assets/produtos/Produto2.jpeg" alt="LG UltraGear Gaming Monitor">
+                <h2>LG UltraGear Gaming Monitor</h2>
+                <p class="description">
+                    O monitor LG UltraGear é a escolha ideal para gamers exigentes que buscam desempenho máximo.
+                    Equipado com painel IPS, oferece cores vivas e ângulos de visão amplos. Com taxa de atualização
+                    de 180Hz e tempo de resposta de 1ms (GtG), garante jogabilidade fluida e sem atrasos.
+                    Compatível com AMD FreeSync e NVIDIA G-SYNC.
+                </p>
+                <div class="price-box">
+                    <span class="current-price">R$ 1.264,17</span>
+                    <span class="old-price">R$ 1.399,00</span>
+                </div>
+                <button type="button" class="btn-buy">Comprar</button>
+            </div>
+        </div>
+
+        <div id="popup3" class="popup">
+            <div class="popup-content">
+                <a href="#produtos" class="close" aria-label="Fechar">&times;</a>
+                <img src="assets/produtos/Produto3.jpeg" alt="ARZOPA Monitor Portátil">
+                <h2>ARZOPA Monitor Portátil 16.1” FHD 144Hz</h2>
+                <p class="description">
+                    O monitor portátil ARZOPA combina mobilidade com alto desempenho visual. Com tela de 16.1 polegadas
+                    em resolução Full HD (1080p) e taxa de atualização de 144Hz, é perfeito para jogos, filmes e
+                    produtividade em movimento. Design fino e suporte integrado facilitam o uso em qualquer lugar.
+                </p>
+                <div class="price-box">
+                    <span class="current-price">R$ 834,05</span>
+                    <span class="old-price">R$ 1.499,99</span>
+                </div>
+                <button type="button" class="btn-buy">Comprar</button>
+            </div>
+        </div>
+
+        <div id="popup4" class="popup">
+            <div class="popup-content">
+                <a href="#produtos" class="close" aria-label="Fechar">&times;</a>
+                <img src="assets/produtos/Produto4.jpeg" alt="Mini Projetor Portátil">
+                <h2>Mini Projetor Portátil</h2>
+                <p class="description">
+                    Compacto e moderno, este mini projetor é ideal para quem busca praticidade sem abrir mão da qualidade.
+                    Seu design leve permite fácil transporte, e o suporte ajustável garante versatilidade na hora de projetar.
+                    Perfeito para apresentações, cinema em casa ou uso externo.
+                </p>
+                <div class="price-box">
+                    <span class="current-price">R$ 577,97</span>
+                    <span class="old-price">R$ 799,00</span>
+                </div>
+                <button type="button" class="btn-buy">Comprar</button>
+            </div>
+        </div>
+
+        <div id="popup5" class="popup">
+            <div class="popup-content">
+                <a href="#produtos" class="close" aria-label="Fechar">&times;</a>
+                <img src="assets/produtos/Produto5.jpeg" alt="Fone de Ouvido JBL">
+                <h2>Fone de Ouvido JBL Over-Ear Wireless</h2>
+                <p class="description">
+                    Os fones JBL over-ear sem fio oferecem som potente e conforto prolongado. Com almofadas macias e
+                    arco ajustável, são perfeitos para longas sessões de música, jogos ou chamadas. Controles integrados
+                    e a assinatura sonora da JBL garantem graves profundos e agudos nítidos.
+                </p>
+                <div class="price-box">
+                    <span class="current-price">R$ 588,69</span>
+                    <span class="old-price">R$ 699,00</span>
+                </div>
+                <button type="button" class="btn-buy">Comprar</button>
+            </div>
+        </div>
+
+        <div id="popup6" class="popup">
+            <div class="popup-content">
+                <a href="#produtos" class="close" aria-label="Fechar">&times;</a>
+                <img src="assets/produtos/Produto6.jpeg" alt="Computador Desktop">
+                <h2>Computador Desktop Intel Dual Core</h2>
+                <p class="description">
+                    Este desktop é uma solução acessível e eficiente para tarefas do dia a dia. Equipado com processador
+                    Intel Dual Core, 4GB de RAM e SSD de 120GB. Acompanha monitor LED de 19” com entradas HDMI e VGA,
+                    além de teclado e mouse — kit completo pronto para uso.
+                </p>
+                <div class="price-box">
+                    <span class="current-price">R$ 839,90</span>
+                    <span class="old-price">R$ 1.280,08</span>
+                </div>
+                <button type="button" class="btn-buy">Comprar</button>
+            </div>
+        </div>
+
+        <!-- Seção Sobre Nós -->
+        <section id="sobre" class="section-sobre">
+            <div class="sobre-container">
+                <div class="sobre-text">
+                    <h2>Sobre Nós</h2>
+                    <p>
+                        A <strong>UmaLojaVirtual</strong> é um e-commerce fictício voltado para a venda de eletrônicos
+                        de alta qualidade. O foco é oferecer uma experiência de compra prática, segura e acessível,
+                        com um catálogo diversificado para atender diferentes perfis de consumidores.
+                    </p>
+                    <ul>
+                        <li>
+                            <strong>Objetivo:</strong> Proporcionar uma experiência de compra excepcional, com produtos
+                            de qualidade e atendimento dedicado. Facilitamos a compra online garantindo navegação
+                            intuitiva, comunicação clara e um design limpo que incentiva a conclusão das compras.
+                        </li>
+                        <li>
+                            <strong>Visão:</strong> Ser reconhecida como a principal loja virtual de produtos gerais,
+                            destacando-se pela inovação e excelência.
+                        </li>
+                        <li>
+                            <strong>Valores:</strong> Compromisso com a satisfação do cliente, transparência, ética e
+                            responsabilidade social.
+                        </li>
+                    </ul>
+                </div>
+                <div class="sobre-image">
+                    <img src="assets/icons/Alvo.png" alt="Nosso objetivo">
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Contato -->
+        <section id="contato" class="section-contato">
+            <h2>Contato</h2>
+            <p>Preencha o formulário de contato</p>
+
+            <input type="checkbox" id="abrir-formulario" class="form-toggle" hidden>
+            <label for="abrir-formulario" class="btn-open-form">Abrir Formulário</label>
+
+            <div class="form-overlay">
+                <div class="form-container">
+                    <label for="abrir-formulario" class="form-close" aria-label="Fechar">&times;</label>
+                    <h3>Formulário de Contato</h3>
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="assunto">Assunto</label>
+                            <select id="assunto" name="assunto">
+                                <option value="duvida">Dúvida</option>
+                                <option value="suporte">Suporte</option>
+                                <option value="elogio">Elogio</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Escreva sua mensagem" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">Enviar</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 UmaLojaVirtual. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
